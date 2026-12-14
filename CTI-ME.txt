@@ -1,0 +1,15 @@
+KOUZELNÁ ZEMĚ
+
+Spuštění: otevřete index.html (Chrome, Edge, Safari).
+
+Hlas (doporučeno, stačí jednou): dvojklik na vytvor_hlas.bat. Potřebuje Python a internet.
+Vznikne složka "hlas" s nahrávkami Vlasty. Bez ní čte hlas, který je v zařízení;
+pokud v něm český hlas není, hra to ukáže v rodičovském nastavení.
+
+Rodičovské nastavení: podržet ozubené kolečko vlevo dole 1,5 sekundy.
+(Počítáme do 6, dá se zvýšit až do 20.)
+
+Ovládání: ťuknout nebo držet prst tam, kam má holčička jít.
+
+Tablet: nahrajte na GitHub Pages celý obsah této složky včetně složky "hlas",
+stejně jako u synovy hry, do samostatného repozitáře.
